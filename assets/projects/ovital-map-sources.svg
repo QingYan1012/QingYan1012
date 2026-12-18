@@ -35,7 +35,7 @@
     Python
   </text>
   <text x="556" y="123" text-anchor="end" fill="#FBBF24" font-size="12" font-weight="700" font-family="'Cascadia Code', Consolas, monospace">
-    ★ 1
+    ★ 2
   </text>
 
   <g transform="translate(24, 136)"><rect width="56" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="28.0" y="16" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="'Cascadia Code', Consolas, monospace">GIS</text></g><g transform="translate(88, 136)"><rect width="82" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="41.2" y="16" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="'Cascadia Code', Consolas, monospace">XYZ/WMTS</text></g><g transform="translate(178, 136)"><rect width="56" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="28.0" y="16" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="'Cascadia Code', Consolas, monospace">QGIS</text></g><g transform="translate(242, 136)"><rect width="75" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="37.3" y="16" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="'Cascadia Code', Consolas, monospace">Actions</text></g>
