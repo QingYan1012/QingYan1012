@@ -44,7 +44,7 @@
       <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
     <text x="32" y="19.5" fill="#A7F3D0" font-size="12" font-weight="600" font-family="'Cascadia Code', Consolas, monospace">
-      BUILDING · 51 PUBLIC REPOS
+      BUILDING · 52 PUBLIC REPOS
     </text>
   </g>
 
