@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="182" viewBox="0 0 580 182" role="img" aria-label="Tiny Chess Engine">
+  <defs>
+    <linearGradient id="cardBg-tiny-chess-engine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091020"/>
+      <stop offset="100%" stop-color="#0F1930"/>
+    </linearGradient>
+  </defs>
+  <rect width="580" height="182" rx="14" fill="url(#cardBg-tiny-chess-engine)" stroke="#FBBF24" stroke-opacity="0.36" stroke-width="1.4"/>
+  <rect x="0" y="18" width="4" height="44" rx="2" fill="#FBBF24"/>
+
+  <!-- Header -->
+  <text x="24" y="38" fill="#F8FAFC" font-size="21" font-weight="700" font-family="'Segoe UI', system-ui, sans-serif">
+    Tiny Chess Engine
+  </text>
+  <text x="24" y="60" fill="#FBBF24" font-size="12.5" font-weight="600" font-family="'Cascadia Code', Consolas, monospace">
+    4 KB Pure Python Chess Engine
+  </text>
+
+  <!-- Right Badge -->
+  <g transform="translate(402, 20)">
+    <rect width="156" height="26" rx="13" fill="#0F172A" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="78" y="17" text-anchor="middle" fill="#E2E8F0" font-size="11" font-weight="600" font-family="'Cascadia Code', Consolas, monospace">
+      4 KB Engine
+    </text>
+  </g>
+
+  <!-- Description -->
+  <text x="24" y="96" fill="#CBD5E1" font-size="13.5" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    极限体积约束下的纯 Python 国际象棋搜索与局面评估引擎
+  </text>
+
+  <!-- Language & Star indicator -->
+  <circle cx="30" cy="119" r="4.5" fill="#38BDF8"/>
+  <text x="41" y="123" fill="#94A3B8" font-size="12" font-weight="600" font-family="'Segoe UI', system-ui, sans-serif">
+    Python
+  </text>
+  <text x="556" y="123" text-anchor="end" fill="#FBBF24" font-size="12" font-weight="700" font-family="'Cascadia Code', Consolas, monospace">
+    OPEN SOURCE
+  </text>
+
+  <g transform="translate(24, 136)"><rect width="67" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="33.4" y="16" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="'Cascadia Code', Consolas, monospace">Search</text></g><g transform="translate(98, 136)"><rect width="98" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="49.0" y="16" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="'Cascadia Code', Consolas, monospace">Alpha-Beta</text></g><g transform="translate(204, 136)"><rect width="56" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="28.0" y="16" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="'Cascadia Code', Consolas, monospace">4 KB</text></g><g transform="translate(268, 136)"><rect width="59" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="29.5" y="16" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="'Cascadia Code', Consolas, monospace">Agent</text></g>
+</svg>

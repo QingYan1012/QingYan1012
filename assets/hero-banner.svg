@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-label="QingYan1012 Hero Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B16"/>
+      <stop offset="52%" stop-color="#0B1528"/>
+      <stop offset="100%" stop-color="#111C38"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="18%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="85%" cy="72%" r="46%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#A5B4FC"/>
+    </linearGradient>
+    <pattern id="cyberGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#38BDF8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="290" rx="18" fill="url(#bgGrad)"/>
+  <rect width="1200" height="290" rx="18" fill="url(#cyberGrid)"/>
+  <rect width="1200" height="290" rx="18" fill="url(#glowLeft)"/>
+  <rect width="1200" height="290" rx="18" fill="url(#glowRight)"/>
+  <rect x="1" y="1" width="1198" height="288" rx="17" fill="none" stroke="#38BDF8" stroke-opacity="0.26" stroke-width="1.5"/>
+
+  <!-- Top Terminal Bar -->
+  <circle cx="56" cy="44" r="5" fill="#F43F5E" fill-opacity="0.85"/>
+  <circle cx="74" cy="44" r="5" fill="#F59E0B" fill-opacity="0.85"/>
+  <circle cx="92" cy="44" r="5" fill="#10B981" fill-opacity="0.85"/>
+  <text x="114" y="48" fill="#7DD3FC" font-size="13" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace">
+    ~/qingyan1012 $ whoami --role=builder
+  </text>
+
+  <!-- Status Pill -->
+  <g transform="translate(938, 28)">
+    <rect width="212" height="30" rx="15" fill="#0F172A" fill-opacity="0.85" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="18" cy="15" r="4.5" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="19.5" fill="#A7F3D0" font-size="12" font-weight="600" font-family="'Cascadia Code', Consolas, monospace">
+      BUILDING · 51 PUBLIC REPOS
+    </text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="54" y="120" fill="url(#titleGrad)" font-size="48" font-weight="800" letter-spacing="-0.5"
+        font-family="'Segoe UI', 'Inter', system-ui, sans-serif">
+    QingYan1012
+  </text>
+  <text x="54" y="160" fill="#CBD5E1" font-size="19" font-weight="500"
+        font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    Full-Stack Builder · AI Agent Engineering · GIS &amp; Cross-Platform Media Systems
+  </text>
+  <text x="54" y="190" fill="#94A3B8" font-size="14.5"
+        font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    专注跨平台应用（Tauri / Rust）、全自动数据测活管线（IPTV / GIS 图源）与极限约束下的 Agent 工程实践
+  </text>
+
+  <g transform="translate(54, 214)"><rect width="156" height="32" rx="16" fill="#0F172A" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="16" cy="16" r="4" fill="#38BDF8"/><text x="28" y="21" fill="#E2E8F0" font-size="12.5" font-weight="600" font-family="'Segoe UI', 'Inter', system-ui, sans-serif">Tauri v2 · Rust</text></g><g transform="translate(222, 214)"><rect width="174" height="32" rx="16" fill="#0F172A" fill-opacity="0.88" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="16" cy="16" r="4" fill="#818CF8"/><text x="28" y="21" fill="#E2E8F0" font-size="12.5" font-weight="600" font-family="'Segoe UI', 'Inter', system-ui, sans-serif">Python · AI Agents</text></g><g transform="translate(408, 214)"><rect width="170" height="32" rx="16" fill="#0F172A" fill-opacity="0.88" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="16" cy="16" r="4" fill="#34D399"/><text x="28" y="21" fill="#E2E8F0" font-size="12.5" font-weight="600" font-family="'Segoe UI', 'Inter', system-ui, sans-serif">GIS · Tile Pipelines</text></g><g transform="translate(590, 214)"><rect width="190" height="32" rx="16" fill="#0F172A" fill-opacity="0.88" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="16" cy="16" r="4" fill="#60A5FA"/><text x="28" y="21" fill="#E2E8F0" font-size="12.5" font-weight="600" font-family="'Segoe UI', 'Inter', system-ui, sans-serif">React 19 · TypeScript</text></g>
+
+  <!-- Right Side Decorative HUD -->
+  <g transform="translate(860, 88)">
+    <rect width="290" height="162" rx="14" fill="#091120" fill-opacity="0.86" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.2"/>
+    <text x="20" y="30" fill="#38BDF8" font-size="12" font-weight="700" font-family="'Cascadia Code', Consolas, monospace">
+      SYSTEM // FOCUS AREAS
+    </text>
+    <line x1="20" y1="42" x2="270" y2="42" stroke="#1E293B" stroke-width="1"/>
+    <text x="20" y="68" fill="#E2E8F0" font-size="13" font-family="'Cascadia Code', Consolas, monospace">
+      01  Cross-Platform Apps
+    </text>
+    <text x="20" y="94" fill="#E2E8F0" font-size="13" font-family="'Cascadia Code', Consolas, monospace">
+      02  AI Agent &amp; Tooling
+    </text>
+    <text x="20" y="120" fill="#E2E8F0" font-size="13" font-family="'Cascadia Code', Consolas, monospace">
+      03  GIS &amp; Live Pipelines
+    </text>
+    <text x="20" y="146" fill="#7DD3FC" font-size="12" font-family="'Cascadia Code', Consolas, monospace">
+      status: shipping_in_prod ✓
+    </text>
+  </g>
+</svg>
