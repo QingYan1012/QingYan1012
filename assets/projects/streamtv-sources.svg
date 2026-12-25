@@ -35,7 +35,7 @@
     Python
   </text>
   <text x="556" y="123" text-anchor="end" fill="#FBBF24" font-size="12" font-weight="700" font-family="'Cascadia Code', Consolas, monospace">
-    ★ 1
+    ★ 2
   </text>
 
   <g transform="translate(24, 136)"><rect width="56" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="28.0" y="16" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="'Cascadia Code', Consolas, monospace">IPTV</text></g><g transform="translate(88, 136)"><rect width="90" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="45.1" y="16" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="'Cascadia Code', Consolas, monospace">XMLTV EPG</text></g><g transform="translate(186, 136)"><rect width="59" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="29.5" y="16" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="'Cascadia Code', Consolas, monospace">2-Hop</text></g><g transform="translate(253, 136)"><rect width="56" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/><text x="28.0" y="16" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="'Cascadia Code', Consolas, monospace">CDN</text></g>
